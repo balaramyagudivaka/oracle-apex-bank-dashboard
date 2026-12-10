@@ -9,7 +9,7 @@ A small Oracle APEX app built on 5,000 rows of the UCI Bank Marketing dataset.
 - Wrote Oracle SQL in SQL Workshop to compare subscription counts and rates
 
 ## Key SQL
-```sql above SELECT job,
+```sql 
 SELECT job,
        COUNT(*) AS clients,
        ROUND(AVG(CASE WHEN y = 'yes' THEN 1 ELSE 0 END) * 100, 1) AS pct_subscribed
